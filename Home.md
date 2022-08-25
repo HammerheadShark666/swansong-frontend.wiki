@@ -4,7 +4,8 @@ The registration functionality of the CMS is for demonstration purposes only.
 
 A user can register via the register page, they will then receive a confirmation email to confirm the registration.
 
-![Register2](uploads/04c21f7d6133b6518a9aa51c9a91f20a/Register2.PNG)
+![Register2](https://user-images.githubusercontent.com/103519731/186694713-33c39cd2-f99a-4cc9-9582-189fc76e737c.PNG)
+ 
 
 ## Forgotten Password
 
