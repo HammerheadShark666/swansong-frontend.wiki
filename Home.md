@@ -72,7 +72,7 @@ Artist editing allows the allows the editing of the artist details, photo and me
 
 ![Artist-edit-member2](https://user-images.githubusercontent.com/103519731/186695889-dd5da429-211e-4807-a228-476b8dbf72c9.PNG)
 
-## Lookups#
+## Lookups
 
 There are 3 sets of lookup data, Country, Record Label and Studio.
 
