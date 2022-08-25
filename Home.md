@@ -6,15 +6,14 @@ A user can register via the register page, they will then receive a confirmation
 
 ![Register2](https://user-images.githubusercontent.com/103519731/186694713-33c39cd2-f99a-4cc9-9582-189fc76e737c.PNG)
  
-
 ## Forgotten Password
 
 ![Forgotten-password2](https://user-images.githubusercontent.com/103519731/186694927-40a9e7d5-955e-4e7d-9dce-251cd5442b50.PNG)
  
 ## Login
 
-![Login2](uploads/eb6498c85d31dc35cfe5ad85d16dad3d/Login2.PNG)
-
+![Login2](https://user-images.githubusercontent.com/103519731/186696127-9d962333-8d48-4d8d-b9a3-500de7407f1c.PNG)
+ 
 ## Home
 
 The home page shows the latest albums, artists and members that have been added.
