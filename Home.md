@@ -1,6 +1,6 @@
-### SwanSong Front End (Vue.js)
+### SwanSong CMS Front End (Vue.js)
 
-This SwanSong front end provides the front end to the SwanSong CMS, giving users the ability to manage the SwanSong CMS data.
+The SwanSong site provides the front end to the SwanSong CMS, giving users the ability to manage the SwanSong CMS data.
 
 The project is a single page application (SPA), developed using the [Vue.js](https://vuejs.org/) library.  
 
@@ -10,9 +10,7 @@ Other libraries used are:
 [Axios (http client)](https://axios-http.com/docs/intro)           
 [VueRouter (routing)](https://router.vuejs.org//)       
 [Element-plus (components)](https://element-plus.org/)       
-
-The [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki) provides the back end functionality.
-
+ 
 The project is made up of the following areas:
 
 - [Register](./Register)
@@ -25,9 +23,13 @@ The project is made up of the following areas:
 - [Look Ups](./Look-Ups)
 - [Profile](./Profile)
 
+### Api
+
+The project access endpoints in the [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki).
+
 ### Hosting
 
-The SwanSong front end project is hosted on Azure, within an microsoft.web/staticsites. 
+The SwanSong site is hosted on Azure, within an microsoft.web/staticsites. 
  
 Images are retrieved from Azure Storage Containers.
 
