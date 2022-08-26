@@ -1,6 +1,15 @@
 ### SwanSong Front End (Vue.js)
 
-This project is the front end of the SwanSong CMS, giving uses the ability to manage the SwanSong data.
+This SwanSong front end is the front end of the SwanSong CMS, giving uses the ability to manage the SwanSong data.
+
+The project is a single page application developed using the [Vue.js](https://vuejs.org/) library.  
+
+Other libraries used are:
+
+[Vuex (storage)](https://vuex.vuejs.org/)          
+[VueRouter (routing)](https://router.vuejs.org//)       
+[Element-plus (components)](https://element-plus.org/)       
+
 
 The [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki) provides the backend functionality.
 
