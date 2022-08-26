@@ -5,7 +5,9 @@ The members home page allows for a new member to be entered and gives access to 
 <img src="https://user-images.githubusercontent.com/103519731/186888374-1fe7c09d-e0de-4e49-a92e-0c040384245f.PNG" width="500">
 
 ### Search
- 
+
+Members can be searched for by letter or text. 
+
 <img src="https://user-images.githubusercontent.com/103519731/186888793-b75307da-c5fe-47d3-8d30-f8c8207d96ad.PNG" width="300">
  
 
