@@ -1,4 +1,4 @@
-### SwanSong Front End (Sample Vue Project)
+### SwanSong Front End (Vue.js)
 
 This project is the front end of the SwanSong CMS, giving uses the ability to manage the SwanSong data.
 
