@@ -47,4 +47,7 @@ The CI/CD process is:
 
 4. The Merge triggers the ci/cd pipeline to build and deploy the project to the Azure Static Website swansong-fe-uat. 
 
-https://github.com/HammerheadShark666/swansong-frontend/blob/main/.github/workflows/azure-static-web-apps-yellow-glacier-0d171ca03.yml
+### Code
+
+The pipeline workflow file can be found at [File](https://github.com/HammerheadShark666/swansong-frontend/blob/main/.github/workflows/azure-static-web-apps-yellow-glacier-0d171ca03.yml)
+
