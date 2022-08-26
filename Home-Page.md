@@ -1,3 +1,5 @@
-The home page shows the latest albums, artists and members that have been added.
+The home page shows a random selection of albums, artists and members.
+ 
+<img src="https://user-images.githubusercontent.com/103519731/186887009-9cd2597a-02d5-4cc5-b1c5-fdf696446c07.PNG" width="500"/>
 
-![Home2](https://user-images.githubusercontent.com/103519731/186694995-5491ad75-5cd4-44c0-b1ad-f7e2c40e2f6b.PNG)
+ 
