@@ -49,7 +49,7 @@ The CI/CD process is:
 
 ### Code
 
-The pipeline workflow file can be found at [File](https://github.com/HammerheadShark666/swansong-frontend/blob/main/.github/workflows/azure-static-web-apps-yellow-glacier-0d171ca03.yml)
+The pipeline workflow file can be found at [azure-static-web-apps-yellow-glacier-0d171ca03.yml](https://github.com/HammerheadShark666/swansong-frontend/blob/main/.github/workflows/azure-static-web-apps-yellow-glacier-0d171ca03.yml)
 
 ### Completed Pipeline Workflow
 
