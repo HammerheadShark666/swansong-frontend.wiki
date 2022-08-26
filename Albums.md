@@ -1,4 +1,4 @@
-### Albums Home
+### Albums (Home Page)
 
 The albums home page allows for a new album to be entered and gives access to the search functionality.
  
