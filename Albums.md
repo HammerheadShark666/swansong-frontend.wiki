@@ -29,3 +29,5 @@ The album song dialog box also allows for a song to be edited.
 ![Album-edit-song2](https://user-images.githubusercontent.com/103519731/186695492-3084c1eb-893e-4371-860a-23d92c7e1a06.PNG)
 
 The code for albums can be found at [Components](https://github.com/HammerheadShark666/swansong-frontend/tree/main/SwanSong.Vue/src/components/albums) and [Store](https://github.com/HammerheadShark666/swansong-frontend/blob/main/SwanSong.Vue/src/store/album.module.js)
+
+### Code
