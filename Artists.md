@@ -1,4 +1,4 @@
-### Artists Home
+### Artists (Home Page)
 
 The artist home page allows for a new artist to be entered and gives access to the search functionality.
 
