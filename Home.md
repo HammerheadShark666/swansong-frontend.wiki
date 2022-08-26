@@ -10,6 +10,8 @@ Other libraries used are:
 [Axios (http client)](https://axios-http.com/docs/intro)           
 [VueRouter (routing)](https://router.vuejs.org//)       
 [Element-plus (components)](https://element-plus.org/)       
+
+Element-plus rules are used for control validation.
  
 The project is made up of the following areas:
 
