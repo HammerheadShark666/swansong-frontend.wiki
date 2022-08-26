@@ -16,4 +16,6 @@ Member editing allows the editing of the member details and photo.
 
 <img src="https://user-images.githubusercontent.com/103519731/186888834-74140052-5041-4ace-9862-1de3d0e71fc1.PNG" width="500">
 
+### Code
+
 The code for members can be found at [Components](https://github.com/HammerheadShark666/swansong-frontend/tree/main/SwanSong.Vue/src/components/members) and [Store](https://github.com/HammerheadShark666/swansong-frontend/blob/main/SwanSong.Vue/src/store/member.module.js)
