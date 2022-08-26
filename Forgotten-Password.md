@@ -1,1 +1,5 @@
-![Forgotten-password2](https://user-images.githubusercontent.com/103519731/186694927-40a9e7d5-955e-4e7d-9dce-251cd5442b50.PNG)
+ 
+
+<img src="https://user-images.githubusercontent.com/103519731/186886434-dd961347-7709-4dbb-9f95-787c8645a35d.PNG" width="500"/>
+ 
+ 
