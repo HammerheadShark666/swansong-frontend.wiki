@@ -46,3 +46,5 @@ The CI/CD process is:
 3. Merge pull request into the main branch.
 
 4. The Merge triggers the ci/cd pipeline to build and deploy the project to the Azure Static Website swansong-fe-uat. 
+
+https://github.com/HammerheadShark666/swansong-frontend/blob/main/.github/workflows/azure-static-web-apps-yellow-glacier-0d171ca03.yml
