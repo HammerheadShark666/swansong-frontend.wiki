@@ -10,7 +10,8 @@ Members can be searched for by letter or text.
 
 <img src="https://user-images.githubusercontent.com/103519731/186888793-b75307da-c5fe-47d3-8d30-f8c8207d96ad.PNG" width="300">
  
-
 ### Edit 
+
+Member editing allows the editing of the member details and photo.
 
 <img src="https://user-images.githubusercontent.com/103519731/186888834-74140052-5041-4ace-9862-1de3d0e71fc1.PNG" width="500">
