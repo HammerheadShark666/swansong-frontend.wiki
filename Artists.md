@@ -12,14 +12,18 @@ Artists can be searched for by letter or text.
 
 ### Artist Edit
 
-Artist editing allows the allows the editing of the artist details, photo and members. Albums can be accessed via this page.
+Artist editing allows the editing of the artist details, photo and members. Albums can be accessed via this page.
 
 ![Artist-edit2](https://user-images.githubusercontent.com/103519731/186695780-d789d27e-dd4e-45c4-96e5-d727694df56b.PNG)
 
 ### Artist Add Member
 
+The member dialog box allows a member to be added.
+
 ![Artist-add-member2](https://user-images.githubusercontent.com/103519731/186695828-b969c32a-af5d-4c83-a8f5-2c3fd6abb5f5.PNG)
 
-### Artist Edit Member
+Artist Edit Member
+
+The member dialog box also allows for member details to be edited.
 
 ![Artist-edit-member2](https://user-images.githubusercontent.com/103519731/186695889-dd5da429-211e-4807-a228-476b8dbf72c9.PNG)
