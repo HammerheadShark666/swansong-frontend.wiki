@@ -1,5 +1,6 @@
-
 ### Members Home
+
+The members home page allows for a new member to be entered and gives access to the search functionality.
 
 <img src="https://user-images.githubusercontent.com/103519731/186888374-1fe7c09d-e0de-4e49-a92e-0c040384245f.PNG" width="500">
 
