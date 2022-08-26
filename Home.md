@@ -6,10 +6,10 @@ The project is a single page application developed using the [Vue.js](https://vu
 
 Other libraries used are:
 
-[Vuex (storage)](https://vuex.vuejs.org/)          
+[Vuex (storage)](https://vuex.vuejs.org/)  
+[Axios (http client)](https://axios-http.com/docs/intro)           
 [VueRouter (routing)](https://router.vuejs.org//)       
 [Element-plus (components)](https://element-plus.org/)       
-
 
 The [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki) provides the backend functionality.
 
@@ -33,7 +33,7 @@ Images are retrieved from Azure Storage Containers.
 
 ### CI/CD 
 
-The process for CI/CD is:
+The CI/CD process is:
 
 1. Push local branch to remote branch.
 
@@ -41,4 +41,4 @@ The process for CI/CD is:
 
 3. Merge pull request into the main branch.
 
-4. The Merge triggers the ci/cd pipeline to build and deploy the project to the Azure Static Website  swansong-fe-uat. 
+4. The Merge triggers the ci/cd pipeline to build and deploy the project to the Azure Static Website swansong-fe-uat. 
