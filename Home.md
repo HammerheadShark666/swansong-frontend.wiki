@@ -27,11 +27,11 @@ The project is made up of the following areas:
 
 ### Api
 
-The project access endpoints in the [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki).
+The project makes calls to the [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki).
 
 ### Hosting
 
-The SwanSong site is hosted on Azure, within an microsoft.web/staticsites. 
+The SwanSong CMS site is hosted on Azure, within an microsoft.web/staticsites service. 
  
 Images are retrieved from Azure Storage Containers.
 
@@ -45,7 +45,7 @@ The CI/CD process is:
 
 3. Merge pull request into the main branch.
 
-4. The Merge triggers the ci/cd pipeline to build and deploy the project to the Azure Static Website swansong-fe-uat. 
+4. The merge to main triggers the ci/cd pipeline workflow to build and deploy the project to the Azure Static Website **swansong-fe-uat**. 
 
 ### Code
 
