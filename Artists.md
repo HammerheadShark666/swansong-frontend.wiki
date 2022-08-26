@@ -28,4 +28,6 @@ The member dialog box also allows for member details to be edited.
 
 ![Artist-edit-member2](https://user-images.githubusercontent.com/103519731/186695889-dd5da429-211e-4807-a228-476b8dbf72c9.PNG)
 
+### Code
+
 The code for artists can be found at [Components](https://github.com/HammerheadShark666/swansong-frontend/tree/main/SwanSong.Vue/src/components/artists) and [Store](https://github.com/HammerheadShark666/swansong-frontend/blob/main/SwanSong.Vue/src/store/artist.module.js)
