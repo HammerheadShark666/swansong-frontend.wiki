@@ -1,9 +1,9 @@
 ## Album Home
 
 The album home page allows for a new album to be entered and gives access to the search functionality.
-
-![Album-add2](https://user-images.githubusercontent.com/103519731/186695093-af53ad1f-ce9a-4dea-8b6b-d363a2a0227f.PNG)
-
+ 
+<img src="https://user-images.githubusercontent.com/103519731/186887471-59e147b4-a461-410e-82d9-6c04ae8d7b3d.PNG" width="500"/>
+ 
 ## Album Search
 
 Albums can be searched for by letter or text.
@@ -13,8 +13,8 @@ Albums can be searched for by letter or text.
 ## Album Edit
 
 Album editing allows the allows the editing of the album details, photo and songs.
-
-![Album-edit2](https://user-images.githubusercontent.com/103519731/186695349-8090481b-d0b7-4f28-a652-2fd5744fbb94.PNG)
+  
+<img src="https://user-images.githubusercontent.com/103519731/186888003-992b63c8-a27d-4c7a-b9b9-83e6bee876a7.PNG" width="500"/>
  
 ## Album Add Song
 
