@@ -27,7 +27,7 @@ The project is made up of the following areas:
 
 ### Api
 
-The project makes calls to the [SwanSong Api](https://github.com/HammerheadShark666/swansong-backend/wiki).
+The project makes calls to the [SwanSong Api](https://github.com/HammerheadShark666/swansong-api/wiki).
 
 ### Hosting
 
